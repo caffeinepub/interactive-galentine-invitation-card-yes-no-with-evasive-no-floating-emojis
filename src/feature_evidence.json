@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-remove-the-decorative-tulip-bouquet-image-from-the-ui-by-deleting-the-img-elements-that-reference-assets-generated-tulip-bouquet-dim-512x512-png-from-both-the-initial-invitation-card-and-the-success-card",
+      "featureTitle": "Remove the decorative tulip bouquet image from the UI by deleting the <img> elements that reference /assets/generated/tulip-bouquet.dim_512x512.png from both the initial invitation card and the success card.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

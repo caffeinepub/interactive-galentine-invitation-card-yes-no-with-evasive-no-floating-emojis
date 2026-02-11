@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Remove tulip bouquet decorative image from invitation and success cards",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Remove the decorative tulip bouquet image from both the invitation and success cards while keeping layout centered and balanced.",
+      "acceptanceCriteria": [
+        "The invitation screen no longer renders an image with src \"/assets/generated/tulip-bouquet.dim_512x512.png\".",
+        "The success screen no longer renders an image with src \"/assets/generated/tulip-bouquet.dim_512x512.png\".",
+        "The layout remains centered and visually balanced after removing the image (no unexpected empty spacing or misalignment)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Delete the <img> element (and its wrapper) that references \"/assets/generated/tulip-bouquet.dim_512x512.png\" from the invitation card header and the success card content. Adjust surrounding spacing classes as needed (e.g., header/content margins/padding) to keep the card composition visually balanced and centered, without changing the existing single-page invitation -> success flow or the Yes/No behaviors."
+        }
+      ]
+    }
+  ]
+}

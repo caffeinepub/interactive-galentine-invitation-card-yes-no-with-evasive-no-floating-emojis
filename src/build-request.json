@@ -1,0 +1,37 @@
+{
+  "kind": "build_request",
+  "title": "Remove the unwanted decorative image from the Galentine card",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Remove the decorative tulip bouquet image from the UI by deleting the <img> elements that reference /assets/generated/tulip-bouquet.dim_512x512.png from both the initial invitation card and the success card.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "can you remove that image"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The invitation screen no longer renders an image with src \"/assets/generated/tulip-bouquet.dim_512x512.png\".",
+        "The success screen no longer renders an image with src \"/assets/generated/tulip-bouquet.dim_512x512.png\".",
+        "The layout remains centered and visually balanced after removing the image (no unexpected empty spacing or misalignment)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui or other immutable paths.",
+    "Keep the application as a single-page flow (invitation card -> success card) with existing Yes/No behaviors unchanged."
+  ],
+  "nonGoals": [
+    "Do not remove or change the background pattern image (/assets/generated/galentine-pattern.dim_1600x900.png).",
+    "No backend changes or new backend functionality."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

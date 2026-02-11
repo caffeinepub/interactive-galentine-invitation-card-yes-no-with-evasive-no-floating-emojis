@@ -1,2 +1,3 @@
-# interactive-galentine-invitation-card-yes-no-with-evasive-no-floating-emojis
-Exported from Caffeine project: Interactive Galentine invitation card (Yes/No with evasive No + floating emojis)
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

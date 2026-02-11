@@ -1,0 +1,14 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-11T11:22:45.382Z",
+  "summary": "REQ-6 appears to be implemented by removing the decorative tulip bouquet <img> usage from the main UI (invitation and success views) in App.tsx; no evidence in the shown diff of remaining references to /assets/generated/tulip-bouquet.dim_512x512.png. No clear unrequested features are evidenced beyond the requested UI removal.",
+  "missing_requirements": [],
+  "hallucinated_features": [],
+  "confidence": 0.66,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/App.tsx",
+    "project_state.json"
+  ]
+}

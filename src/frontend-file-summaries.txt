@@ -1,0 +1,8 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the Galentine invitation card with Yes/No buttons, handles view switching to success message, and includes floating emoji layer with background pattern.",
+  "frontend/src/components/FloatingEmojiLayer.tsx": "Component that continuously spawns and animates floating emojis (🌷💗✨) upward across the viewport with automatic cleanup to prevent DOM buildup.",
+  "frontend/src/hooks/useEvasiveNoButton.ts": "Custom hook that manages the evasive \"No\" button behavior, calculating random positions within card bounds on hover and touch events.",
+  "frontend/src/index.css": "Global styles with OKLCH color system including custom Galentine theme colors (pink palette) and floating emoji animation keyframes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Galentine-specific colors, custom shadows for pink-themed buttons and cards, and increased border radius.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are needed for this client-side only application."
+}

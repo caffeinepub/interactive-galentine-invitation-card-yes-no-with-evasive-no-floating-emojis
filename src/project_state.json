@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Single-page interactive \"Will you be my Galentine?\" web card with playful UI/animations (Yes/No buttons, evasive No button, floating emoji hearts) and a second confirmation screen.",
+  "architectural_notes": [
+    "Implement as a self-contained HTML file with inline CSS/JS.",
+    "UI flow: Page 1 card -> on Yes hide Page 1/show Page 2.",
+    "No button uses random repositioning within the card bounds on hover/touch.",
+    "Background animation: periodically spawn floating emoji elements and remove them after a timeout."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-react-ui-that-reproduces-the-provided-galentine-invitation-experience-a-centered-card-on-a-soft-pink-background-with-the-title-will-you-be-my-galentine-two-buttons-yes-and-no-and-a-second-card-screen-that-appears-after-clicking-yes-with-the-message-yayyyy-and-you-re-officially-stuck-with-me-forever-ilysm",
+      "title": "Create a single-page React UI that reproduces the provided Galentine invitation experience: a centered card on a soft pink background with the title “Will you be my Galentine? 🌷💗✨”, two buttons (“Yes 🌷💗✨” and “No 😤”), and a second card/screen that appears after clicking “Yes” with the message “Yayyyy 🌷💗✨” and “You’re officially stuck with me forever. ilysm✨”.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-evasive-no-button-behavior-when-the-pointer-hovers-over-the-no-button-desktop-or-when-the-user-touches-it-mobile-the-button-should-move-to-a-random-position-within-the-bounds-of-the-card-container-so-it-remains-visible-and-clickable-but-difficult-to-press",
+      "title": "Implement an evasive “No” button behavior: when the pointer hovers over the “No” button (desktop) or when the user touches it (mobile), the button should move to a random position within the bounds of the card container so it remains visible and clickable but difficult to press.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-continuous-floating-emoji-animation-layer-across-the-viewport-periodically-spawn-or-elements-at-random-horizontal-positions-at-the-bottom-and-animate-them-upward-until-they-fade-out-then-remove-them-from-the-dom-to-avoid-buildup",
+      "title": "Add a continuous floating emoji animation layer across the viewport: periodically spawn 🌷, 💗, or ✨ elements at random horizontal positions at the bottom and animate them upward until they fade out, then remove them from the DOM to avoid buildup.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-playful-galentine-visual-theme-colors-typography-spacing-and-shadows-inspired-by-the-provided-html-css-soft-pink-page-background-white-rounded-card-with-a-pink-tinted-drop-shadow-and-a-yes-button-styled-with-a-pink-gradient-implement-styling-using-tailwind-and-existing-ui-component-composition-where-appropriate-without-modifying-any-files-under-frontend-src-components-ui-or-other-immutable-paths",
+      "title": "Apply a coherent, playful Galentine visual theme (colors, typography, spacing, and shadows) inspired by the provided HTML/CSS: soft pink page background, white rounded card with a pink-tinted drop shadow, and a “Yes” button styled with a pink gradient; implement styling using Tailwind (and existing UI component composition where appropriate) without modifying any files under frontend/src/components/ui or other immutable paths.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-generated-static-images-listed-in-image-requirements-to-frontend-public-assets-generated-and-incorporate-them-into-the-page-design-as-decorative-visuals-without-routing-them-through-the-backend",
+      "title": "Add the generated static images (listed in image requirements) to frontend/public/assets/generated and incorporate them into the page design as decorative visuals without routing them through the backend.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-decorative-tulip-bouquet-image-from-the-ui-by-deleting-the-img-elements-that-reference-assets-generated-tulip-bouquet-dim-512x512-png-from-both-the-initial-invitation-card-and-the-success-card",
+      "title": "Remove the decorative tulip bouquet image from the UI by deleting the <img> elements that reference /assets/generated/tulip-bouquet.dim_512x512.png from both the initial invitation card and the success card.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create an interactive Galentine invitation single-page website with a card UI, Yes/No buttons (No evades cursor/touch), a second page/message on Yes, and floating emoji animations.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Remove the unwanted image from the page design (user requested: \"remove that image\").",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Interactive Galentine invitation card (Yes/No with evasive No + floating emojis)",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
